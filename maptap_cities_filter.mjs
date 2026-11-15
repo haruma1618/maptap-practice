@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFile, writeFile } from "node:fs/promises";
 
-const DATABASE_PATH = "./maptap_raw_database_20261106.json"
+const DATABASE_PATH = "./maptap_raw_database_20261115.json"
 const OUTPUT_PATH = "./all_locs_maptap.json";
 
 let origDatabase;
@@ -286,7 +286,8 @@ let maptapSpecialCodes = {
     "Tristan da Cunha": "SH",
     "Pitcairn Islands": "PN",
 	"Saint-Pierre and Miquelon": "PM",
-	"Saint Barthélemy": "BL"
+	"Saint Barthélemy": "BL",
+	"Naoero": "NR"
 }
 
 countryNameToIso2 = {...countryNameToIso2, ...maptapSpecialCodes};
