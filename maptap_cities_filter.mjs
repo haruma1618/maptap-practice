@@ -317,6 +317,8 @@ async function main() {
 			admin = o.admin;
 		} else if (nameArr.length >= 3) {
 			admin = nameArr[1];
+		} else if (["Scotland", "England", "Northern Ireland", "Wales"].includes(countryOfCity)) {
+			admin = countryOfCity;
 		}
 
 		let population = Object.hasOwn(o, "population") ? o.population : null;
