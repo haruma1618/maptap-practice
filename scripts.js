@@ -896,7 +896,7 @@ function setCurrCountries(mapVal=null) {
 }
 
 d.id("min-difficulty").listen("change", (e)=>{
-    e.target.value = Math.min(Math.max(e.target.value, 1), 8);
+    e.target.value = Math.min(Math.max(e.target.value, 1), 9);
 })
 d.id("max-difficulty").listen("change", (e)=>{
     if (e.target.value === "") {
