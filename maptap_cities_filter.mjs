@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFile, writeFile } from "node:fs/promises";
 
-const DATABASE_PATH = "./maptap_raw_database_20261213.json"
+const DATABASE_PATH = "./maptap_raw_database_20261222.json"
 const OUTPUT_PATH = "./all_locs_maptap.json";
 
 let origDatabase;
@@ -299,7 +299,7 @@ async function main() {
 
     console.log(`${DATABASE_PATH} - Original cities: ${origDatabase.length}`);
 
-    const newCities = origDatabase.filter(x => x.disabled != true).map((o) => {
+    const newCities = origDatabase.filter(x => x.disabled != true || x.comingSoon).map((o) => {
 		let nameArr = o.name.split(", ");
         let name = nameArr[0];
         let countryCode;

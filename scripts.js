@@ -575,7 +575,7 @@ function setCurrCities() {
 }
 
 let maptapDiffColors = [
-    "#00cc88", "#33cc00", "#88cc00", "#cccc00", "#cc7700", "#cc3000", "#cc0077", "#cc00cc"
+    "#00cc88", "#33cc00", "#88cc00", "#cccc00", "#cc7700", "#cc3000", "#cc0077", "#cc00cc", "#7700cc"
 ];
 
 function addAllLocMarkers() {
@@ -890,7 +890,7 @@ d.id("max-difficulty").listen("change", (e)=>{
         e.target.value = 8;
         return;
     }
-    e.target.value = Math.min(Math.max(e.target.value, 1), 8);
+    e.target.value = Math.min(Math.max(e.target.value, 1), 9);
 })
 
 for (let pref of mapPrefs) {
