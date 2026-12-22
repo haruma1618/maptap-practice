@@ -29,7 +29,8 @@
             <div style="font-size: 13px; color: #f4b">Selected: <span id="selected-subdivs"></span></div>
         </div>
     </div>
-    <div id="left-hide-btn">&lt;</div>
+    <div id="left-hide-btn" class="above-panel-btn">&lt;</div>
+    <div id="about-btn" class="above-panel-btn" title="About this project">?</div>
     <div id="left-panel">
         <div>
             <div style="text-align: center; margin-left: 10px; margin-right: 10px; color: #ddd; font-size: 13px">
@@ -249,6 +250,23 @@
         </div>
     </div>
 
+    <div id="starting-popup" class="center-popup" style="display: none; background-color: #000c; text-align: center;">
+        <h3>MapTap Location Practice</h3>
+        <br>
+        <div style="font-size: 12px" style="text-align: center;">
+            This site allows you to practice any country or region in MapTap at your own pace.<br><br>
+            I started this project back in March, when Versus mode first released. It has helped me improve so much, I hope it helps you too!<br><br>
+            (Yeah drills are a thing now, I like this better =))<br><br>
+            I update the database weekly, whenever a new update comes out in <a href="https://maptap.gg/locations" target="_blank" rel="noopener noreferrer">https://maptap.gg/locations</a>.
+            <br><br>
+            I recommend checking out "More settings", the auto remove feature is very useful imo!
+            <br><br>
+            Polygons aren't implemented yet, might get around to it soon. Mobile also isn't supported rn, sorry =(
+        </div>
+        <div style="height: 15px"></div>
+        <button id="starting-close" style="padding: 3px 8px 3px 8px; background-color: #666; border-color: #888;">OK</button>
+    </div>
+
     <div id="remove-satellites-popup" class="center-popup" style="display: none;">
         <button id="remove-satellites-exit" style="position: absolute; top: 10px; right: 10px">X</button>
 
@@ -344,7 +362,8 @@
         </div> -->
 
         <div style="height: 25px"></div>
-        <button id="country-code-input-toggle" style="font-size: 12px; text-align: center; background-color: #222;">Fallback - enter list of country codes</button>
+        <!-- <button id="country-code-input-toggle" style="font-size: 12px; text-align: center; background-color: #222;">Fallback - enter list of country codes</button>
+        -->
         <div id="country-code-input" style="display: none; width: 100%; text-align: center;">
             <div style="height: 5px"></div>
             <input type="text" id="custom-map-input" style="width: 100%; margin-bottom: 7px" placeholder="GB,FR,DE">

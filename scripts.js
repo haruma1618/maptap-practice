@@ -56,6 +56,7 @@ let convertToType = {
 };
 
 let settings = {
+    "startingPopup": {"val": true, "id": null, "type": "b"},
     "globeBrightness": {"val": 1.2, "id": "globe-brightness-slider", "type": "n", "textId": "globe-brightness-value"},
     "scoringDiff": {"val": 1, "id": "scoring-diff-slider", "type": "n", "textId": "scoring-diff-value"},
     "fadeTime": {"val": 1000, "id": "location-fade-slider", "type": "n", "textId": "location-fade-value"},
@@ -63,7 +64,7 @@ let settings = {
     "autoRemoveDist": {"val": 40, "id": "auto-remove-dist", "type": "n"},
     "autoRemoveTimes": {"val": 2, "id": "auto-remove-num-times", "type": "n"},
     "showDivision": {"val": true, "id": "checkbox-division-name", "type": "b"},
-    "showCountry": {"val": false, "id": "checkbox-country-name", "type": "b"},
+    "showCountry": {"val": true, "id": "checkbox-country-name", "type": "b"},
     "showPopulation": {"val": false, "id": "checkbox-city-pop", "type": "b"},
     "showDifficulty": {"val": true, "id": "checkbox-city-diff", "type": "b"},
     "showOutline": {"val": true, "id": "checkbox-outline", "type": "b"},
@@ -397,6 +398,18 @@ function changeSettingVis() {
 }
 changeSettingVis();
 
+if (val("startingPopup")) {
+    d.id("starting-popup").style.display = "flex";
+    setSetting("startingPopup", false);
+}
+
+d.id("starting-close").listen("click", ()=>{
+    d.id("starting-popup").style.display = "none";
+})
+
+d.id("about-btn").listen("click", ()=>{
+    d.id("starting-popup").style.display = "flex";
+})
 
 d.id("checkbox-maptap-database").listen("change", (e)=>{
     changeSettingVis();
